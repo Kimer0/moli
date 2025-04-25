@@ -1,0 +1,311 @@
+.barra {
+  width: 89px;
+  height: 3px;
+  background-color: #fe6565;
+}
+
+.text-vision {
+  font-size: 16px;
+  color: #184b54;
+  letter-spacing: 0;
+  text-align: justify;
+  line-height: 20px;
+  font-weight: light;
+  margin-top: 20px;
+}
+
+.menuback {
+  padding-top: 5px;
+  padding-bottom: 5px;
+  background-color: #184b54;
+  margin: auto;
+  opacity: 0.8;
+  height: auto;
+}
+
+.centrado {
+  margin: 10px auto;
+  display: block;
+}
+
+.card {
+  margin: 5px;
+}
+
+.col-imagen {
+  padding-left: 0.5px;
+  padding-right: 0.5px;
+}
+
+.col-imagen img {
+  width: 100%;
+  height: 300px;
+}
+
+.menu {
+  margin-top: 500px;
+}
+
+.submenu {
+  border: 2px solid white;
+  margin-right: 20px;
+  margin-bottom: 5px;
+  padding: 30px;
+}
+
+.btn {
+  background-color: #184b54;
+  border: 2px solid white;
+  padding: 30px;
+  color: white;
+}
+
+.vision {
+  margin-left: 250px;
+  margin-right: 250px;
+}
+
+.link {
+  color: white;
+  text-decoration: underline;
+}
+
+.link:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.espaciolink {
+  margin-top: 40px;
+}
+
+.carousel-item {
+  max-height: 720px;
+}
+
+.margen {
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+.bck-second {
+  background-color: #fe6565;
+  padding: 10px;
+}
+
+#myVideo {
+  min-width: 100%;
+  min-height: 100%;
+}
+
+@media (max-width: 544px) {
+  #myVideo {
+    width: 200px;
+    min-height: 100%;
+  }
+  .menu {
+    margin-top: 0px;
+  }
+  .submenu {
+    margin-right: 0px;
+    padding: 10px;
+  }
+  .vision {
+    margin: 0px;
+  }
+  .espaciolink {
+    margin-top: 0px;
+  }
+  .link {
+    color: white;
+    text-decoration: underline;
+  }
+
+  .carousel-item {
+    max-height: 184px;
+  }
+
+  .col-imagen {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+
+  .margen {
+    margin-top: 50px;
+    margin-bottom: 50px;
+  }
+}
+
+.img-footer {
+  margin-bottom: 20px;
+}
+
+.submenu a {
+  color: white;
+  text-decoration: none;
+}
+
+.box-conten h4 h3 {
+  color: white;
+}
+
+.submenu:hover {
+  background-color: #184b54;
+  color: white;
+  border: 0px solid transparent;
+}
+
+.scrolled {
+  background-color: #184b54;
+  opacity: 0.9;
+}
+
+.custom-toggler.navbar-toggler {
+  border-color: white;
+  border: 0px;
+}
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,255,255, 0.9)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+.flex-box {
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+}
+.flex-wrap-wrap {
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+.flex-justify-center {
+  -webkit-box-pack: center;
+  -moz-box-pack: center;
+  -webkit-justify-content: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+}
+
+.flex-align-center {
+  -webkit-box-align: center;
+  -moz-box-align: center;
+  -webkit-align-items: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.footer-basic {
+  padding: 40px 0;
+  background-color: #184b54;
+  color: #ffffff;
+}
+
+.footer-basic ul {
+  padding: 0;
+  list-style: none;
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.footer-basic li {
+  padding: 0 10px;
+}
+
+.footer-basic ul a {
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.footer-basic ul a:hover {
+  opacity: 1;
+}
+
+.footer-basic .social {
+  text-align: center;
+  padding-bottom: 25px;
+}
+
+.footer-basic .social > a {
+  font-size: 24px;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  display: inline-block;
+  text-align: center;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  margin: 0 8px;
+  color: inherit;
+  opacity: 0.75;
+}
+
+.footer-basic .social > a:hover {
+  opacity: 0.9;
+}
+
+.footer-basic .copyright {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 0;
+}
+
+.download {
+  background-color: #979797;
+  min-height: 200px;
+}
+
+.sociala {
+  background-color: #ffffff;
+}
+.socialicon {
+  color: #184b54;
+}
+
+.textodireccionfooter {
+  size: 16px;
+}
+
+.card-title {
+  size: 16px;
+}
+
+.titulo {
+  font-weight: 600;
+  font-size: 31;
+  color: #979797;
+}
+
+.tituloWhite {
+  font-weight: 600;
+  font-size: 31;
+  color: #ffffff;
+}
+
+.carousel-item.active img {
+  transition: transform 5000ms linear 0s;
+  transform: scale(1.2, 1.2);
+}
+
+.bck-second #myVideo {
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+}
+
+/* Add some content at the bottom of the video/page */
+.bck-second > .content {
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  color: #f1f1f1;
+  width: 100%;
+  padding: 20px;
+}
