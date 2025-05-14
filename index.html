@@ -264,7 +264,7 @@
                     </div>
                 </div>
                 <div class="col-md-4">
-                    <div id="capsulaActiva" class="text-center">
+                    <div id="capsulaActivaIMG" class="text-center">
                         <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100-1-1.png" class="img-fluid mb-3" alt="Cápsula 1">
                     </div>
                 </div>
@@ -310,67 +310,33 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-2 capsula-item" data-capsula="2">
-                                <div class="position-relative">
-                                    <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png" class="img-fluid capsula-thumb " alt="C1">
-                                    <span class="capsula-number">C2</span>
-                                </div>
-                            </div>
-                            <div class="col-2 capsula-item" data-capsula="3">
-                                <div class="position-relative">
-                                    <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png" class="img-fluid capsula-thumb " alt="C1">
-                                    <span class="capsula-number">C3</span>
-                                </div>
-                            </div>
-                            <div class="col-2 capsula-item" data-capsula="4">
-                                <div class="position-relative">
-                                    <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png" class="img-fluid capsula-thumb " alt="C1">
-                                    <span class="capsula-number">C4</span>
-                                </div>
-                            </div>
-                            <div class="col-2 capsula-item" data-capsula="5">
-                                <div class="position-relative">
-                                    <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png" class="img-fluid capsula-thumb " alt="C1">
-                                    <span class="capsula-number">C5</span>
-                                </div>
-                            </div>
-                            <div class="col-2 capsula-item" data-capsula="6">
-                                <div class="position-relative">
-                                    <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png" class="img-fluid capsula-thumb " alt="C1">
-                                    <span class="capsula-number">C6</span>
-                                </div>
-                            </div>
-                            <div class="col-2 capsula-item" data-capsula="7">
-                                <div class="position-relative">
-                                    <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png" class="img-fluid capsula-thumb " alt="C1">
-                                    <span class="capsula-number">C7</span>
-                                </div>
-                            </div>
-                            <div class="col-2 capsula-item" data-capsula="8">
-                                <div class="position-relative">
-                                    <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png" class="img-fluid capsula-thumb " alt="C1">
-                                    <span class="capsula-number">C8</span>
+                            <div class="col-2 capsula-item" data-capsula="1">
+                                <div class="position-relative capsula-thumb-container">
+                                    <span class="capsula-number">C1</span>
+                                    <div class="d-flex align-items-center justify-content-center h-100">
+                                        <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png" class="img-fluid capsula-thumb active" alt="C1">
+                                    </div>
                                 </div>
                             </div>
                             <div class="col-2 capsula-item" data-capsula="1">
-                                <div class="position-relative">
-                                    <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png" class="img-fluid capsula-thumb " alt="C1">
+                                <div class="position-relative capsula-thumb-container">
                                     <span class="capsula-number">C1</span>
+                                    <div class="d-flex align-items-center justify-content-center h-100">
+                                        <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png" class="img-fluid capsula-thumb active" alt="C1">
+                                    </div>
                                 </div>
                             </div>
                             <div class="col-2 capsula-item" data-capsula="1">
-                                <div class="position-relative">
-                                    <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png" class="img-fluid capsula-thumb " alt="C1">
+                                <div class="position-relative capsula-thumb-container">
                                     <span class="capsula-number">C1</span>
+                                    <div class="d-flex align-items-center justify-content-center h-100">
+                                        <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png" class="img-fluid capsula-thumb active" alt="C1">
+                                    </div>
                                 </div>
                             </div>
-                            <div class="col-2 capsula-item" data-capsula="1">
-                                <div class="position-relative">
-                                    <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png" class="img-fluid capsula-thumb" alt="C1">
-                                    <span class="capsula-number">C1</span>
-                                </div>
-                            </div>
-                            <!-- Repetir para C2-C11 -->
+
+                            
+                           
                         </div>
                     </div>
                 </div>
@@ -490,41 +456,144 @@
 
 <script>
 document.addEventListener('DOMContentLoaded', function() {
-    const capsulas = {
-        1: {
-            imagen: 'https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100-1-1.png',
-            titulo: 'CÁPSULA 1',
-            subtitulo: 'Dormitorio Principal',
-            descripcion: 'Espacio perfecto para una cama King (o menor) y sus veladores.',
-            adicionales: [
-                'Persiana eléctrica exterior',
-                'Rollers sunscreen o blackout',
-                'Aire acondicionado'
-            ],
-            precios: {
-                dormitorio: '399 UF + IVA',
-                closet: '55 UF + IVA'
-            }
-        },
-        // Agregar datos para cápsulas 2-6
-    };
+    // Datos de las cápsulas
 
-    document.querySelectorAll('.capsula-thumb').forEach(thumb => {
+    
+    const capsulas = [
+            {
+                "id": "1",
+                "numero": "c1",
+                "titulo":"Cápsula 1",
+                "subtitulo": "Dormitorio Principal",
+                "descripcion": "Espacio perfecto para una cama King (o menor) y sus veladores.",
+                "adicionales": ['Persiana eléctrica exterior','Rollers sunscreen o blackout', 'Aire acondicionado'],
+                "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100-1-1.png",
+                "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png",
+                "alt": "Diseño de una habitación moderna con una cama doble, mesas de noche y un ambiente acogedor. Ideal para una vivienda modular o casa prefabricada. Espacio perfecto para disfrutar de una segunda vivienda. Tecno Fast Home."
+            },
+            {
+            "id": "2",
+            "numero": "C2",
+            "titulo":"Cápsula 2",
+            "subtitulo": "Dormitorio Principal",
+            "descripcion": "Espacio perfecto para una cama King (o menor) y sus veladores.",
+            "adicionales": ['Persiana eléctrica exteriors','Rollers sunscreen o blackout', 'Aire acondicionado'],
+            "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c22-image.png",
+            "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100-2.png",
+            "alt": "Diseño interior de una vivienda modular con dos camas individuales, ideal para una segunda vivienda o casa prefabricada. Espacio funcional y acogedor que maximiza el uso del área. Tecno Fast Home.\n\n---\n\nDistribución de una casa modular con un ambiente que incluye dos camas y un pequeño escritorio, perfecto para un dormitorio compartido en una vivienda de vacaciones. Tecno Fast Home.\n\n---\n\nPlano de una casa prefabricada que muestra un dormitorio con dos camas y mobiliario minimalista, ideal para aprovechar al máximo el espacio en una segunda vivienda. Tecno Fast Home."
+            },
+            {
+            "id": "3",
+            "numero": "c3",
+            "img": "https://tecnofasthome.cl/wp-content/uploads/2024/08/c3-al-revesmesa-de-trabajo-15-100.jpeg",
+            "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/08/c3-al-revesmesa-de-trabajo-15-100-1-e1724709952745.jpeg",
+            "alt": "Diseño de una casa modular con dos habitaciones, baño y áreas de almacenamiento, ideal como segunda vivienda. Presenta un layout funcional y moderno. Marca Tecno Fast Home."
+            },
+            {
+            "id": "4",
+            "numero": "c4",
+            "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c4-image.png",
+            "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100-4.png",
+            "alt": "Diseño de un baño en una vivienda modular, con dos bañeras, lavamanos y acabados modernos. Ideal para una casa prefabricada que busca funcionalidad y estilo. Tecno Fast Home.\n\nPlano de distribución de un baño en una casa modular, mostrando la disposición de los accesorios y un ambiente acogedor. Perfecto para una segunda vivienda. Tecno Fast Home."
+            },
+            {
+            "id": "5",
+            "numero": "c5",
+            "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c5-image.png",
+            "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100-5.png",
+            "alt": "Diseño de una vivienda modular que incluye un baño y una zona de descanso. La distribución optimiza el espacio, ideal para una casa prefabricada o como segunda vivienda. Tecno Fast Home."
+            },
+            {
+            "id": "6",
+            "numero": "c6",
+            "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c6-image.png",
+            "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100-6.png",
+            "alt": "Diseño de un comedor moderno con una mesa rectangular y sillas elegantes, ideal para una vivienda modular. Este espacio destaca por su funcionalidad y estilo, perfecto para compartir momentos en una casa prefabricada. Tecno Fast Home."
+            },
+            {
+            "id": "7",
+            "numero": "c7",
+            "img": "https://tecnofasthome.cl/wp-content/uploads/2024/07/c7-image-mobile.png",
+            "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c7-mini.png",
+            "alt": "Diseño interior de una vivienda modular con un ambiente acogedor, que incluye una sala de estar con un sofá cómodo y una mesa de comedor. Ideal para una casa prefabricada o como segunda vivienda. Tecno Fast Home."
+            },
+            {
+            "id": "8",
+            "numero": "c8",
+            "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c8-image.png",
+            "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c8-mini.png",
+            "alt": "Diseño de un espacio interior con un sofá moderno y una mesa de centro decorativa que incluye elementos como plantas y libros, ideal para una vivienda modular. Este ambiente refleja la comodidad y funcionalidad que se puede encontrar en casas prefabricadas. Tecno Fast Home."
+            },
+            {
+            "id": "9",
+            "numero": "c9",
+            "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c9-image.png",
+            "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c9-mini.png",
+            "alt": "Vista aérea de un comedor en una casa modular con un diseño moderno, destacando una mesa de madera clara y sillas que complementan el ambiente. Ideal para disfrutar de momentos en familia. Tecno Fast Home."
+            },
+            {
+            "id": "10",
+            "numero": "c10",
+            "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c10-image.png",
+            "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c10-mini.png",
+            "alt": "Tecno Fast Home"
+            },
+            {
+            "id": "11",
+            "numero": "c11",
+            "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c11-image.png",
+            "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c11-mini.png",
+            "alt": "Diseño de un dormitorio en una vivienda modular, con una cama matrimonial y dos mesas de noche. Ideal para una casa prefabricada o como segunda vivienda. Marca Tecno Fast Home."
+            }
+        ];
+  
+
+    // Función para renderizar las cápsulas
+    function renderizarCapsulas() {
+        const wrapper = document.querySelector('.capsulas-wrapper');
+        wrapper.innerHTML = capsulas.map((capsula, index) => `
+            <div class="col-2 capsula-item" data-capsula="${capsula.id}">
+                <div class="position-relative capsula-thumb-container">
+                    <span class="capsula-number">${capsula.numero}</span>
+                    <div class="d-flex align-items-center justify-content-center h-100">
+                        <img src="${capsula.img_preview}" class="img-fluid capsula-thumb ${index === 0 ? 'active' : ''}" alt="${capsula.numero}">
+                    </div>
+                </div>
+            </div>
+        `).join('');
+    }
+
+    // Inicializar el carrusel
+    renderizarCapsulas();
+
+   
+
+    document.querySelectorAll('.capsula-item').forEach(thumb => {
         thumb.addEventListener('click', function() {
-            const capsulaId = this.parentElement.dataset.capsula;
-            const capsula = capsulas[capsulaId];
-            
+            console.log(this)
+           // const capsulaId = this.parentElement.dataset.capsula;
+            const capsulaId = this.getAttribute('data-capsula');
+            console.log(capsulaId)
+            const [capsula] = capsulas.filter((item) => item.id === capsulaId);
+
+            console.log(capsula);
             // Actualizar thumbnails activos
-            document.querySelectorAll('.capsula-thumb').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.capsula-item').forEach(t => t.classList.remove('active'));
             this.classList.add('active');
             
             // Animar transición
             const contenedor = document.getElementById('capsulaActiva');
+            const contenedorIMG = document.getElementById('capsulaActivaIMG');
+
+            console.log(contenedor)
+
             contenedor.style.opacity = 0;
             
             setTimeout(() => {
                 // Actualizar contenido
-                contenedor.querySelector('img').src = capsula.imagen;
+
+                
+                contenedorIMG.querySelector('img').src = capsula.img;
                 contenedor.querySelector('h3').textContent = capsula.titulo;
                 contenedor.querySelector('h4').textContent = capsula.subtitulo;
                 contenedor.querySelector('p').textContent = capsula.descripcion;
@@ -534,9 +603,9 @@ document.addEventListener('DOMContentLoaded', function() {
                 ul.innerHTML = capsula.adicionales.map(item => `<li>• ${item}</li>`).join('');
                 
                 // Actualizar precios
-                const precios = contenedor.querySelectorAll('.precio');
-                precios[0].textContent = capsula.precios.dormitorio;
-                precios[1].textContent = capsula.precios.closet;
+               // const precios = contenedor.querySelectorAll('.precio');
+              //  precios[0].textContent = capsula.precios.dormitorio;
+                //precios[1].textContent = capsula.precios.closet;
                 
                 contenedor.style.opacity = 1;
             }, 300);
@@ -548,6 +617,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <style>
 
     .capsula-thumb-container {
+        background-color: #f8f9fa;
         padding: 15px;
         height: 200px;
         position: relative;
@@ -592,6 +662,12 @@ document.addEventListener('DOMContentLoaded', function() {
         top: 50%;
         transform: translateY(-50%);
         z-index: 10;
+    }
+    #capsulaActivaIMG{
+        img{
+            width: 240px;
+            height: 490px;
+        }
     }
 
     .capsulas-wrapper {
