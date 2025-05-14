@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MOLI - Agendar Visita</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@eonasdan/tempus-dominus@6.7.19/dist/css/tempus-dominus.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      .header {
+        background-color: #1a1a1a;
+        padding: 0.5rem 1rem; /* Reducido el padding vertical */
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .main-content {
+        margin-top: 60px; /* Ajustado para coincidir con el nuevo tamaño del header */
+        display: flex;
+        min-height: calc(100vh - 60px); /* Ajustado también aquí */
+      }
+
+      .back-button {
+        color: white;
+        text-decoration: none;
+        border: 1px solid white;
+        padding: 5px 15px;
+        border-radius: 5px;
+      }
+
+      .main-content {
+        margin-top: 50px;
+        display: flex;
+      }
+
+      .image-section {
+        flex: 1;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+      }
+
+      .form-section {
+        flex: 1;
+        padding: 2rem;
+        background: white;
+      }
+
+      .step {
+        margin-bottom: 1.5rem;
+      }
+
+      .step-number {
+        display: inline-block;
+        width: 25px;
+        height: 25px;
+        background: #ff0000;
+        color: white;
+        text-align: center;
+        border-radius: 50%;
+        margin-right: 10px;
+      }
+
+      .calendar {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .calendar th,
+      .calendar td {
+        padding: 10px;
+        text-align: center;
+        border: 1px solid #ddd;
+      }
+
+      .calendar th {
+        background: #f5f5f5;
+      }
+
+      .calendar-nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 1rem;
+        background: #f5f5f5;
+        padding: 10px;
+      }
+
+      .modify-button {
+        color: #ff0000;
+        text-decoration: none;
+        font-size: 0.9rem;
+      }
+
+      .footer {
+        background: #1a1a1a;
+        color: white;
+        padding: 1rem;
+        font-size: 0.8rem;
+        text-align: center;
+      }
+
+      .accordion-button {
+        padding: 1rem;
+      }
+
+      .accordion-button .step-number {
+        margin-right: 10px;
+        width: 25px;
+        height: 25px;
+        background: #ff0000;
+        color: white;
+        text-align: center;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 14px;
+      }
+
+      .accordion-button:not(.collapsed) {
+        background-color: #f8f9fa;
+        color: #000;
+        box-shadow: none;
+      }
+
+      .accordion-button:focus {
+        box-shadow: none;
+        border-color: rgba(0, 0, 0, 0.125);
+      }
+
+      .accordion-item {
+        border: 1px solid rgba(0, 0, 0, 0.125);
+        margin-bottom: 0.5rem;
+      }
+
+      .accordion-body {
+        padding: 1.5rem;
+      }
+    </style>
+    <!-- Agregamos los estilos de Tempus Dominus -->
+  </head>
+  <body>
+    <header class="header d-flex justify-content-between align-items-center">
+      <a href="index.html" class="back-button">Volver al sitio</a>
+      <img src="assets/img/logodos.svg" alt="Logo" height="30" />
+    </header>
+
+    <main class="main-content">
+      <div
+        class="image-section"
+        style="background-image: url('assets/img/fondos/foto1.jpg')"
+      >
+        <div style="position: absolute; bottom: 20px; left: 20px; color: white">
+          <h2>CASA MODULAR HOME</h2>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <h2 class="mb-4">Agenda tu visita</h2>
+
+        <div class="accordion" id="visitaAccordion">
+          <!-- Paso 1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseOne"
+                aria-expanded="true"
+                aria-controls="collapseOne"
+              >
+                <span class="step-number">1</span>
+                Selecciona una fecha y hora
+              </button>
+            </h2>
+            <div
+              id="collapseOne"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#visitaAccordion"
+            >
+              <div class="accordion-body">
+                <div class="input-group mb-3">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="datetimepicker"
+                    placeholder="Selecciona fecha y hora"
+                  />
+                  <span class="input-group-text">
+                    <i class="fas fa-calendar"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Paso 2 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo"
+                aria-expanded="false"
+                aria-controls="collapseTwo"
+              >
+                <span class="step-number">2</span>
+                Agregar detalles
+              </button>
+            </h2>
+            <div
+              id="collapseTwo"
+              class="accordion-collapse collapse"
+              data-bs-parent="#visitaAccordion"
+            >
+              <div class="accordion-body">
+                <form>
+                  <div class="row mb-3">
+                    <div class="col-md-6">
+                      <label for="nombres" class="form-label">Nombres *</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="nombres"
+                        required
+                      />
+                    </div>
+                    <div class="col-md-6">
+                      <label for="apellidos" class="form-label"
+                        >Apellidos *</label
+                      >
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="apellidos"
+                        required
+                      />
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="email" class="form-label">Email *</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      required
+                    />
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="telefono" class="form-label">Teléfono</label>
+                    <div class="input-group">
+                      <span class="input-group-text">+569</span>
+                      <input
+                        type="tel"
+                        class="form-control"
+                        id="telefono"
+                        required
+                      />
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="direccion" class="form-label"
+                      >Dirección (opcional)</label
+                    >
+                    <input type="text" class="form-control" id="direccion" />
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="rut" class="form-label">RUT</label>
+                    <input type="text" class="form-control" id="rut" />
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="conociste" class="form-label"
+                      >¿Cómo nos conociste?</label
+                    >
+                    <select class="form-select" id="conociste" required>
+                      <option value="">Seleccione</option>
+                      <option value="redes">Redes Sociales</option>
+                      <option value="amigos">Amigos</option>
+                      <option value="web">Búsqueda Web</option>
+                      <option value="otros">Otros</option>
+                    </select>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="comentarios" class="form-label"
+                      >Comente si tiene alguna solicitud especial
+                      (opcional)</label
+                    >
+                    <textarea
+                      class="form-control"
+                      id="comentarios"
+                      rows="3"
+                    ></textarea>
+                  </div>
+
+                  <button type="submit" class="btn btn-danger">AGENDAR</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div>
+        Panamericana Norte 17.000 Colina, Chile | +562 27905001 |
+        tecnofast@home.cl
+      </div>
+      <div class="mt-2">
+        <small
+          >Términos y condiciones | Las directivas y prácticas de Tecno Fast
+          Home se aplican al uso de sus datos</small
+        >
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Agregamos los scripts necesarios -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@eonasdan/tempus-dominus@6.7.19/dist/js/tempus-dominus.min.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const picker = new tempusDominus.TempusDominus(
+          document.getElementById("datetimepicker"),
+          {
+            localization: {
+              locale: "es",
+              format: "dd/MM/yyyy HH:mm",
+            },
+            restrictions: {
+              minDate: new Date(),
+              daysOfWeekDisabled: [0], // Domingo deshabilitado
+            },
+            display: {
+              components: {
+                decades: false,
+                year: true,
+                month: true,
+                date: true,
+                hours: true,
+                minutes: true,
+                seconds: false,
+              },
+              icons: {
+                time: "fas fa-clock",
+                date: "fas fa-calendar",
+                up: "fas fa-arrow-up",
+                down: "fas fa-arrow-down",
+                previous: "fas fa-chevron-left",
+                next: "fas fa-chevron-right",
+                today: "fas fa-calendar-check",
+                clear: "fas fa-trash",
+                close: "fas fa-xmark",
+              },
+            },
+          }
+        );
+      });
+    </script>
+  </body>
+</html>
