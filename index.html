@@ -36,7 +36,7 @@
                 navigation</span><span class="navbar-toggler-icon"></span></button>
 
         <!-- <a href="https://tecnofasthome.cl" class="navbar-brand d-none d-md-block" style="margin-right: 2rem;">
-            <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/tfhome-white.png" height="40" alt="Tecno Fast Home">
+            <img src="assets/img/logo_tecnofast.png" height="40" alt="Tecno Fast Home">
         </a> -->
         
         <div class="collapse navbar-collapse" id="navcol-1">
@@ -75,10 +75,10 @@
                             <!-- Logos en la parte superior -->
                             <div class="row mb-4">
                                 <div class="col-md-6 text-end">
-                                    <img src="assets/img/moli-main.png" alt="MOLI Logo" style="height: 100px;">
+                                    <img src="assets/img/footer/moli.svg" alt="MOLI Logo" style="height: 100px;">
                                 </div>
                                 <div class="col-md-6 text-start">
-                                    <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/tfhome-white.png" alt="Tecno Fast Home Logo" style="height: 100px;">
+                                    <img src="assets/img/logo_tecnofast.png" alt="Tecno Fast Home Logo" style="height: 100px;">
                                 </div>
                             </div>
                             <p class="text-center text-white" style="font-size: 1.2rem; font-weight: 500;">Con más de 400 proyectos ejecutados a lo largo de todo Chile, MOLI Ingeniería y Construcción es una empresa líder a nivel nacional, en el desarrollo y ejecución de proyectos habitacionales e industriales del tipo modular. Nuestro grupo profesional multidisciplinario cuenta con experiencia y conocimiento para llevar a cabo la gestión integral de proyectos de infraestructura de cualquier índole. Nuestra logística y colaboradores nos permiten tener un alcance en todo el territorio nacional, resolviendo las necesidades particulares de cada cliente, en tiempo, forma y costos convenidos.</p>
@@ -101,10 +101,10 @@
                             <!-- Logos en la parte superior -->
                             <div class="row mb-4">
                                 <div class="col-md-6 text-end">
-                                    <img src="assets/img/moli-main.png" alt="MOLI Logo" style="height: 100px;">
+                                    <img src="assets/img/footer/moli.svg" alt="MOLI Logo" style="height: 100px;">
                                 </div>
                                 <div class="col-md-6 text-start">
-                                    <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/tfhome-white.png" alt="Tecno Fast Home Logo" style="height: 100px;">
+                                    <img src="assets/img/logo_tecnofast.png" alt="Tecno Fast Home Logo" style="height: 100px;">
                                 </div>
                             </div>
                             
@@ -130,10 +130,10 @@
                             <!-- Logos en la parte superior -->
                             <div class="row mb-4">
                                 <div class="col-md-6 text-end">
-                                    <img src="assets/img/moli-main.png" alt="MOLI Logo" style="height: 100px;">
+                                    <img src="assets/img/footer/moli.svg" alt="MOLI Logo" style="height: 100px;">
                                 </div>
                                 <div class="col-md-6 text-start">
-                                    <img src="https://tecnofasthome.cl/wp-content/uploads/2024/06/tfhome-white.png" alt="Tecno Fast Home Logo" style="height: 100px;">
+                                    <img src="assets/img/logo_tecnofast.png" alt="Tecno Fast Home Logo" style="height: 100px;">
                                 </div>
                             </div>
                             
@@ -264,11 +264,12 @@
                     <p>Ancho: 3.50m </p>    
                     <p>Largo: 6.00m </p>  
                     <p>Alto: 2.44m </p>    
-                      <p>Fabricadas con estructura de acero y revestimientos de madera, terminaciones de gran estándar y 100% equipadas.</p>
-                    <div class="d-flex flex-column justify-content-end h-50">
+                    <p>Fabricadas con estructura de acero y revestimientos de madera, terminaciones de gran estándar y 100% equipadas.</p>
+                    <div class="d-flex flex-column justify-content-end">
                         <h4>Valor promedio en fábrica</h4>
                         <h3>23 UF/M2 + IVA</h3>
                         <small>*Más traslado y montaje (variable por destino)</small>
+                        <a class="btn" href="https://tecnofasthome.cl/wp-content/uploads/2024/08/capsulas-recortablesv2-web.pdf">Descarga tus cápsulas aquí</a>
                     </div>
                 </div>
                 <div class="col-md-4">
@@ -289,9 +290,11 @@
                         </ul>
                         <div class="mt-4">
                             <p>Dormitorio Principal</p>
-                            <div class="precio">399 UF + IVA</div>
+                            <div id="precioDormitorio" class="precio">399 UF + IVA</div>
                             <p>Equipamiento Closet</p>
-                            <div class="precio">55 UF + IVA</div>
+                            <div id="precioCloset" class="precio">55 UF + IVA</div>
+
+                            <p class="mt-4"><small>*Valor puesto en fábrica. Se debe considerar traslado y montaje de acuerdo a ubicación de terreno</small></p>
                         </div>
                     </div>
                 </div>
@@ -365,7 +368,7 @@
                 <img height="900px" class="d-block d-sm-block d-md-none centrado" src="assets/img/proceso_movil.svg">
             </div>
 
-            <h3 class="text-center" style="color: #FE6565;font-family: 'Source Sans Pro', sans-serif;">¡Llegamos
+            <h3 class="text-center mt-4" style="color: #FE6565;font-family: 'Source Sans Pro', sans-serif;">¡Llegamos
                 a todo <strong style="font-weight: bold"> Chile!</strong></h3>
             <div class="d-flex justify-content-center"><img height="500px" class="d-none d-md-block"
                     src="assets/img/mapa.svg">
@@ -499,82 +502,151 @@ document.addEventListener('DOMContentLoaded', function() {
                 "adicionales": ['Persiana eléctrica exterior','Rollers sunscreen o blackout', 'Aire acondicionado'],
                 "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100-1-1.png",
                 "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100.png",
-                "alt": "Diseño de una habitación moderna con una cama doble, mesas de noche y un ambiente acogedor. Ideal para una vivienda modular o casa prefabricada. Espacio perfecto para disfrutar de una segunda vivienda. Tecno Fast Home."
+                "alt": "Diseño de una habitación moderna con una cama doble, mesas de noche y un ambiente acogedor. Ideal para una vivienda modular o casa prefabricada. Espacio perfecto para disfrutar de una segunda vivienda. Tecno Fast Home.",
+                "precio": "23 UF/M2 + IVA",
+                "precio_dormitorio": "399 UF + IVA",
+                "precio_closet": "55 UF + IVA",
             },
             {
             "id": "2",
             "numero": "C2",
             "titulo":"Cápsula 2",
-            "subtitulo": "Dormitorio Principal",
-            "descripcion": "Espacio perfecto para una cama King (o menor) y sus veladores.",
-            "adicionales": ['Persiana eléctrica exteriors','Rollers sunscreen o blackout', 'Aire acondicionado'],
+            "subtitulo": "Dormitorio",
+            "descripcion": "Dormitorio Secundario con espacio para dos camas o camarotes.",
+            "adicionales": ['Persiana eléctrica exterior.','Rollers sunscreen o blackout', 'Aire acondicionado'],
             "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c22-image.png",
             "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100-2.png",
-            "alt": "Diseño interior de una vivienda modular con dos camas individuales, ideal para una segunda vivienda o casa prefabricada. Espacio funcional y acogedor que maximiza el uso del área. Tecno Fast Home.\n\n---\n\nDistribución de una casa modular con un ambiente que incluye dos camas y un pequeño escritorio, perfecto para un dormitorio compartido en una vivienda de vacaciones. Tecno Fast Home.\n\n---\n\nPlano de una casa prefabricada que muestra un dormitorio con dos camas y mobiliario minimalista, ideal para aprovechar al máximo el espacio en una segunda vivienda. Tecno Fast Home."
-            },
+            "alt": "Diseño interior de una vivienda modular con dos camas individuales, ideal para una segunda vivienda o casa prefabricada. Espacio funcional y acogedor que maximiza el uso del área. Tecno Fast Home.\n\n---\n\nDistribución de una casa modular con un ambiente que incluye dos camas y un pequeño escritorio, perfecto para un dormitorio compartido en una vivienda de vacaciones. Tecno Fast Home.\n\n---\n\nPlano de una casa prefabricada que muestra un dormitorio con dos camas y mobiliario minimalista, ideal para aprovechar al máximo el espacio en una segunda vivienda. Tecno Fast Home.",
+            "precio": "23 UF/M2 + IVA",
+            "precio_dormitorio": "405 UF + IVA",
+            "precio_closet": "24 UF + IVA",
+        },
             {
             "id": "3",
             "numero": "c3",
+            "titulo":"Cápsula 3",
+            "subtitulo": "Dormitorio / Baño",
+            "descripcion": "Dormitorio Secundario con baño totalmente equipado.",
+            "adicionales": ['Persiana eléctrica exterior.','Rollers sunscreen o blackout', 'Aire acondicionado'],
             "img": "https://tecnofasthome.cl/wp-content/uploads/2024/08/c3-al-revesmesa-de-trabajo-15-100.jpeg",
             "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/08/c3-al-revesmesa-de-trabajo-15-100-1-e1724709952745.jpeg",
-            "alt": "Diseño de una casa modular con dos habitaciones, baño y áreas de almacenamiento, ideal como segunda vivienda. Presenta un layout funcional y moderno. Marca Tecno Fast Home."
-            },
+            "alt": "Diseño de una casa modular con dos habitaciones, baño y áreas de almacenamiento, ideal como segunda vivienda. Presenta un layout funcional y moderno. Marca Tecno Fast Home.",
+            "precio": "23 UF/M2 + IVA",
+            "precio_dormitorio": "495 UF + IVA",
+            "precio_closet": "20 UF + IVA",
+        },
             {
             "id": "4",
             "numero": "c4",
+            "titulo":"Cápsula 4",
+            "subtitulo": "Baño Doble",
+            "descripcion": "Cápsula con 2 baños independientes totalmente equipados.",
+            "adicionales": [],
             "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c4-image.png",
             "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100-4.png",
-            "alt": "Diseño de un baño en una vivienda modular, con dos bañeras, lavamanos y acabados modernos. Ideal para una casa prefabricada que busca funcionalidad y estilo. Tecno Fast Home.\n\nPlano de distribución de un baño en una casa modular, mostrando la disposición de los accesorios y un ambiente acogedor. Perfecto para una segunda vivienda. Tecno Fast Home."
-            },
+            "alt": "Diseño de un baño en una vivienda modular, con dos bañeras, lavamanos y acabados modernos. Ideal para una casa prefabricada que busca funcionalidad y estilo. Tecno Fast Home.\n\nPlano de distribución de un baño en una casa modular, mostrando la disposición de los accesorios y un ambiente acogedor. Perfecto para una segunda vivienda. Tecno Fast Home.",
+            "precio": "23 UF/M2 + IVA",
+            "precio_dormitorio": "556 UF + IVA",
+            "precio_closet": "20 UF + IVA",    
+        },
             {
             "id": "5",
             "numero": "c5",
+            "titulo":"Cápsula 5",
+            "subtitulo": "Baño / Estar",
+            "descripcion": "Cápsula con baño totalmente equipado y espacio para ampliación de dormitorios, living o walk in closet.",
+            "adicionales": ['Persiana eléctrica exterior.','Rollers sunscreen o blackout', 'Aire acondicionado'],
             "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c5-image.png",
             "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100-5.png",
-            "alt": "Diseño de una vivienda modular que incluye un baño y una zona de descanso. La distribución optimiza el espacio, ideal para una casa prefabricada o como segunda vivienda. Tecno Fast Home."
+            "alt": "Diseño de una vivienda modular que incluye un baño y una zona de descanso. La distribución optimiza el espacio, ideal para una casa prefabricada o como segunda vivienda. Tecno Fast Home.",
+            "precio": "23 UF/M2 + IVA",
+            "precio_dormitorio": "493 UF + IVA",
+            "precio_closet": "20 UF + IVA",    
             },
             {
             "id": "6",
             "numero": "c6",
+            "titulo":"Cápsula 6",
+            "subtitulo": "Cocina / Comedor",
+            "descripcion": "Cocina completa con un comedor.",
+            "adicionales": ['Persiana eléctrica exterior.','Rollers sunscreen o blackout', 'Aire acondicionado'],
             "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c6-image.png",
             "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c1mesa-de-trabajo-13-100-6.png",
-            "alt": "Diseño de un comedor moderno con una mesa rectangular y sillas elegantes, ideal para una vivienda modular. Este espacio destaca por su funcionalidad y estilo, perfecto para compartir momentos en una casa prefabricada. Tecno Fast Home."
-            },
+            "alt": "Diseño de un comedor moderno con una mesa rectangular y sillas elegantes, ideal para una vivienda modular. Este espacio destaca por su funcionalidad y estilo, perfecto para compartir momentos en una casa prefabricada. Tecno Fast Home.",
+            "precio": "23 UF/M2 + IVA",
+            "precio_dormitorio": "400 UF + IVA",
+            "precio_closet": "190 UF + IVA",    
+        },
             {
             "id": "7",
-            "numero": "c7",
+            "numero": "c7", 
+            "titulo":"Cápsula 7",
+            "subtitulo": "Living / Cocina / Comedor",
+            "descripcion": "Cocina tipo kitchenette.",
+            "adicionales": ['Persiana eléctrica exterior.','Rollers sunscreen o blackout', 'Aire acondicionado'],
             "img": "https://tecnofasthome.cl/wp-content/uploads/2024/07/c7-image-mobile.png",
             "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c7-mini.png",
-            "alt": "Diseño interior de una vivienda modular con un ambiente acogedor, que incluye una sala de estar con un sofá cómodo y una mesa de comedor. Ideal para una casa prefabricada o como segunda vivienda. Tecno Fast Home."
-            },
+            "alt": "Diseño interior de una vivienda modular con un ambiente acogedor, que incluye una sala de estar con un sofá cómodo y una mesa de comedor. Ideal para una casa prefabricada o como segunda vivienda. Tecno Fast Home.",
+            "precio": "23 UF/M2 + IVA",
+            "precio_dormitorio": "447 UF + IVA",
+            "precio_closet": "104 UF + IVA",    
+        },
             {
             "id": "8",
             "numero": "c8",
+            "titulo":"Cápsula 8",
+            "subtitulo": "Living",
+            "descripcion": "",
+            "adicionales": ['Persiana eléctrica exterior.','Rollers sunscreen o blackout', 'Aire acondicionado'],
             "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c8-image.png",
             "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c8-mini.png",
-            "alt": "Diseño de un espacio interior con un sofá moderno y una mesa de centro decorativa que incluye elementos como plantas y libros, ideal para una vivienda modular. Este ambiente refleja la comodidad y funcionalidad que se puede encontrar en casas prefabricadas. Tecno Fast Home."
-            },
+            "alt": "Diseño de un espacio interior con un sofá moderno y una mesa de centro decorativa que incluye elementos como plantas y libros, ideal para una vivienda modular. Este ambiente refleja la comodidad y funcionalidad que se puede encontrar en casas prefabricadas. Tecno Fast Home.",
+            "precio": "23 UF/M2 + IVA",
+            "precio_dormitorio": "423 UF + IVA",
+            "precio_closet": "18 UF + IVA",    
+        },
             {
             "id": "9",
             "numero": "c9",
+            "titulo":"Cápsula 9",
+            "subtitulo": "Quincho",
+            "descripcion": "Cápsula ideal para compartir en familia o con amigos, cuenta con banqueta integrada al diseño, espacio para instalar parrilla y closets para almacenamiento.",
+            "adicionales": ['Persiana eléctrica exterior.','Rollers sunscreen o blackout', 'Aire acondicionado'],
             "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c9-image.png",
             "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c9-mini.png",
-            "alt": "Vista aérea de un comedor en una casa modular con un diseño moderno, destacando una mesa de madera clara y sillas que complementan el ambiente. Ideal para disfrutar de momentos en familia. Tecno Fast Home."
-            },
+            "alt": "Vista aérea de un comedor en una casa modular con un diseño moderno, destacando una mesa de madera clara y sillas que complementan el ambiente. Ideal para disfrutar de momentos en familia. Tecno Fast Home.",
+            "precio": "23 UF/M2 + IVA",
+            "precio_dormitorio": "333 UF + IVA",
+            "precio_closet": "104 UF + IVA",    
+        },
             {
             "id": "10",
             "numero": "c10",
+            "titulo":"Cápsula 10",
+            "subtitulo": "Ampliación",
+            "descripcion": "Cápsula que nos permite ampliar los espacios de nuestra casa. Cuenta con ventanas termopanel, iluminación led, toma de corrientes débiles y terraza.",
+            "adicionales": ['Persiana eléctrica exterior.','Rollers sunscreen o blackout', 'Aire acondicionado'],
             "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c10-image.png",
             "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c10-mini.png",
-            "alt": "Tecno Fast Home"
+            "alt": "Tecno Fast Home",
+            "precio": "23 UF/M2 + IVA",
+            "precio_dormitorio": "368 UF + IVA",
+            "precio_closet": "18 UF + IVA",    
             },
             {
             "id": "11",
             "numero": "c11",
+            "titulo":"Cápsula 11",
+            "subtitulo": "Dormitorio / Baño",
+            "descripcion": "Dormitorio principal perfecto para una cama queen (o menor) y sus veladores, con baño totalmente equipado. En suite o independiente.",
+            "adicionales": ['Persiana eléctrica exterior.','Rollers sunscreen o blackout', 'Aire acondicionado'],
             "img": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c11-image.png",
             "img_preview": "https://tecnofasthome.cl/wp-content/uploads/2024/06/c11-mini.png",
-            "alt": "Diseño de un dormitorio en una vivienda modular, con una cama matrimonial y dos mesas de noche. Ideal para una casa prefabricada o como segunda vivienda. Marca Tecno Fast Home."
-            }
+            "alt": "Diseño de un dormitorio en una vivienda modular, con una cama matrimonial y dos mesas de noche. Ideal para una casa prefabricada o como segunda vivienda. Marca Tecno Fast Home.",
+            "precio": "23 UF/M2 + IVA",
+            "precio_dormitorio": "510 UF + IVA",
+            "precio_closet": "10 UF + IVA",    
+        }
         ];
   
 
@@ -627,7 +699,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 contenedor.querySelector('h3').textContent = capsula.titulo;
                 contenedor.querySelector('h4').textContent = capsula.subtitulo;
                 contenedor.querySelector('p').textContent = capsula.descripcion;
-                
+                contenedor.querySelector('#precioDormitorio').textContent = capsula.precio_dormitorio;
+                contenedor.querySelector('#precioCloset').textContent = capsula.precio_closet;
                 // Actualizar adicionales
                 const ul = contenedor.querySelector('ul');
                 ul.innerHTML = capsula.adicionales.map(item => `<li>• ${item}</li>`).join('');

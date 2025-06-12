@@ -55,9 +55,17 @@
 
 .btn {
   background-color: #184b54;
-  border: 2px solid white;
-  padding: 30px;
+  border: 1px solid white;
+  padding: 10px 20px;
   color: white;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #184b54;
+  opacity: 0.8;
+  color: white;
+  text-decoration: none;
 }
 
 .vision {
