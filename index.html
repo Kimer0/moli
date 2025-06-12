@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro">
     <link rel="stylesheet" href="assets/css/Bold-BS4-Cards-with-Hover-Effect-50.css">
     <link rel="stylesheet" href="assets/css/jquery.fancybox.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@eonasdan/tempus-dominus@6.7.19/dist/css/tempus-dominus.min.css">
 
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -378,6 +379,115 @@
            
         </div>
     </section>
+    <section id="contacto">
+        <h1 class="text-center titulo">Showroom Agendar Visita</h1>
+        <div class="d-flex justify-content-center">
+            <div class="d-flex justify-content-center barra"></div>
+        </div>
+        <div class="container-fluid mt-5">
+            <div class="row">
+                <div class="col-md-6 p-0">
+                    <div class="image-section" style="background-image: url('assets/img/fondos/foto1.jpg'); min-height: 100vh; background-size: cover; background-position: center;"></div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-section p-5">
+                        <div class="accordion" id="visitaAccordion">
+                            <!-- Paso 1 -->
+                            <div class="card">
+                                <div class="card-header" id="headingOne">
+                                    <h2 class="mb-0">
+                                        <button class="accordion-button" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                            <span class="step-number">1</span>
+                                            Selecciona una fecha y hora
+                                        </button>
+                                    </h2>
+                                </div>
+                                <div id="collapseOne" class="collapse show" aria-labelledby="headingOne" data-parent="#visitaAccordion">
+                                    <div class="card-body">
+                                        <div class="input-group mb-3">
+                                            <input type="text" class="form-control" id="datetimepicker" placeholder="Selecciona fecha y hora">
+                                            <span class="input-group-text">
+                                                <i class="fas fa-calendar"></i>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Paso 2 -->
+                            <div class="card">
+                                <div class="card-header" id="headingTwo">
+                                    <h2 class="mb-0">
+                                        <button class="accordion-button collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                            <span class="step-number">2</span>
+                                            Agregar detalles
+                                        </button>
+                                    </h2>
+                                </div>
+                                <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#visitaAccordion">
+                                    <div class="card-body">
+                                        <form>
+                                            <div class="row mb-3">
+                                                <div class="col-md-6">
+                                                    <label for="nombres" class="form-label">Nombres *</label>
+                                                    <input type="text" class="form-control" id="nombres" required>
+                                                </div>
+                                                <div class="col-md-6">
+                                                    <label for="apellidos" class="form-label">Apellidos *</label>
+                                                    <input type="text" class="form-control" id="apellidos" required>
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label for="email" class="form-label">Email *</label>
+                                                <input type="email" class="form-control" id="email" required>
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label for="telefono" class="form-label">Teléfono</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text">+569</span>
+                                                    <input type="tel" class="form-control" id="telefono" required>
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label for="direccion" class="form-label">Dirección (opcional)</label>
+                                                <input type="text" class="form-control" id="direccion">
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label for="rut" class="form-label">RUT</label>
+                                                <input type="text" class="form-control" id="rut">
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label for="conociste" class="form-label">¿Cómo nos conociste?</label>
+                                                <select class="form-control" id="conociste" required>
+                                                    <option value="">Seleccione</option>
+                                                    <option value="redes">Redes Sociales</option>
+                                                    <option value="amigos">Amigos</option>
+                                                    <option value="web">Búsqueda Web</option>
+                                                    <option value="otros">Otros</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label for="comentarios" class="form-label">Comente si tiene alguna solicitud especial (opcional)</label>
+                                                <textarea class="form-control" id="comentarios" rows="3"></textarea>
+                                            </div>
+
+                                            <button type="submit" class="btn btn-danger">AGENDAR</button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
    <section>
   
     <div class="footer-basic">
@@ -434,10 +544,23 @@
 
         gtag('config', 'UA-139881890-1');
     </script>
+    
+    <!-- Scripts necesarios para Bootstrap 4 -->
     <script src="assets/js/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
     <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@eonasdan/tempus-dominus@6.7.19/dist/js/tempus-dominus.min.js"></script>
     <script src="assets/js/jquery.fancybox.min.js"></script>
     <script src="assets/js/main.js"></script>
+
+    <script>
+        // Inicializar el acordeón
+        $(document).ready(function() {
+            $('.accordion-button').on('click', function() {
+                $(this).toggleClass('collapsed');
+            });
+        });
+    </script>
 </body>
 
 </html>
@@ -484,6 +607,84 @@
     .social-icons a:hover {
         color: #FE6565;
         transform: scale(1.1);
+    }
+
+    .step-number {
+        display: inline-block;
+        width: 25px;
+        height: 25px;
+        background: #ff0000;
+        color: white;
+        text-align: center;
+        border-radius: 50%;
+        margin-right: 10px;
+    }
+
+    .accordion-button {
+        padding: 1rem;
+        background-color: #fff;
+        width: 100%;
+        text-align: left;
+        border: none;
+        outline: none;
+        cursor: pointer;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: #f8f9fa;
+        color: #000;
+    }
+
+    .accordion-button:focus {
+        box-shadow: none;
+        border-color: rgba(0, 0, 0, 0.125);
+    }
+
+    .accordion-button::after {
+        content: '\f107';
+        font-family: 'Font Awesome 5 Free';
+        font-weight: 900;
+        transition: transform 0.3s ease;
+    }
+
+    .accordion-button.collapsed::after {
+        transform: rotate(0deg);
+    }
+
+    .accordion-button:not(.collapsed)::after {
+        transform: rotate(180deg);
+    }
+
+    .card {
+        border: 1px solid rgba(0, 0, 0, 0.125);
+        margin-bottom: 0.5rem;
+    }
+
+    .card-header {
+        padding: 0;
+        background-color: #fff;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+    }
+
+    .card-body {
+        padding: 1.5rem;
+    }
+
+    .collapse {
+        transition: all 0.3s ease;
+    }
+
+    .collapse.show {
+        display: block;
+    }
+
+    .form-section {
+        background: white;
+        min-height: 100vh;
     }
 </style>
 
@@ -801,4 +1002,44 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
 });
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const picker = new tempusDominus.TempusDominus(
+            document.getElementById("datetimepicker"),
+            {
+                localization: {
+                    locale: "es",
+                    format: "dd/MM/yyyy HH:mm",
+                },
+                restrictions: {
+                    minDate: new Date(),
+                    daysOfWeekDisabled: [0], // Domingo deshabilitado
+                },
+                display: {
+                    components: {
+                        decades: false,
+                        year: true,
+                        month: true,
+                        date: true,
+                        hours: true,
+                        minutes: true,
+                        seconds: false,
+                    },
+                    icons: {
+                        time: "fas fa-clock",
+                        date: "fas fa-calendar",
+                        up: "fas fa-arrow-up",
+                        down: "fas fa-arrow-down",
+                        previous: "fas fa-chevron-left",
+                        next: "fas fa-chevron-right",
+                        today: "fas fa-calendar-check",
+                        clear: "fas fa-trash",
+                        close: "fas fa-xmark",
+                    },
+                },
+            }
+        );
+    });
 </script>
