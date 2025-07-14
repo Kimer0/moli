@@ -36,9 +36,7 @@
             data-target="#navcol-1"><span class="sr-only">Toggle
                 navigation</span><span class="navbar-toggler-icon"></span></button>
 
-        <!-- <a href="https://tecnofasthome.cl" class="navbar-brand d-none d-md-block" style="margin-right: 2rem;">
-            <img src="assets/img/logo_tecnofast.png" height="40" alt="Tecno Fast Home">
-        </a> -->
+      
         
         <div class="collapse navbar-collapse" id="navcol-1">
             
@@ -50,12 +48,7 @@
             </ul>
         </div>
 
-       <!-- <a class="navbar-brand my-2 my-lg-0 d-none d-md-block mx-auto" href="#">
-            <img src="assets/img/logodos.svg" width="150" alt=""></a>
-         
-           
-      
-        <a class="d-block d-sm-block d-md-none" href="#"> <img src="assets/img/logodos.svg" width="70" alt=""></a> -->
+     
 
        
 
@@ -270,7 +263,8 @@
                         <h4>Valor promedio en fábrica</h4>
                         <h3>23 UF/M2 + IVA</h3>
                         <small>*Más traslado y montaje (variable por destino)</small>
-                        <a class="btn" href="https://tecnofasthome.cl/wp-content/uploads/2024/08/capsulas-recortablesv2-web.pdf">Descarga tus cápsulas aquí</a>
+                        <a class="btn mt-3 mb-3 d-block d-md-none" href="https://tecnofasthome.cl/wp-content/uploads/2024/08/capsulas-recortablesv2-web.pdf">Descarga tus cápsulas aquí</a>
+                        <a class="btn d-none d-md-block" href="https://tecnofasthome.cl/wp-content/uploads/2024/08/capsulas-recortablesv2-web.pdf">Descarga tus cápsulas aquí</a>
                     </div>
                 </div>
                 <div class="col-md-4">
@@ -346,9 +340,6 @@
                                     </div>
                                 </div>
                             </div>
-
-                            
-                           
                         </div>
                     </div>
                 </div>
@@ -365,8 +356,8 @@
                 <div class="d-flex justify-content-center barra"></div>
             </div>
             <div class="d-flex justify-content-center">
-                <img height="500px" class="d-none d-md-block" src="assets/img/proceso.svg">
-                <img height="900px" class="d-block d-sm-block d-md-none centrado" src="assets/img/proceso_movil.svg">
+                <img height="320px" class="d-none d-md-block" src="assets/img/proceso.svg">
+                <img height="600px" class="d-block d-sm-block d-md-none centrado" src="assets/img/proceso_movil.svg">
             </div>
 
             <h3 class="text-center mt-4" style="color: #FE6565;font-family: 'Source Sans Pro', sans-serif;">¡Llegamos
@@ -422,59 +413,57 @@
                                 </div>
                                 <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#visitaAccordion">
                                     <div class="card-body">
-                                        <form>
-                                            <div class="row mb-3">
-                                                <div class="col-md-6">
-                                                    <label for="nombres" class="form-label">Nombres *</label>
-                                                    <input type="text" class="form-control" id="nombres" required>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <label for="apellidos" class="form-label">Apellidos *</label>
-                                                    <input type="text" class="form-control" id="apellidos" required>
-                                                </div>
-                                            </div>
-
-                                            <div class="mb-3">
-                                                <label for="email" class="form-label">Email *</label>
-                                                <input type="email" class="form-control" id="email" required>
-                                            </div>
-
-                                            <div class="mb-3">
-                                                <label for="telefono" class="form-label">Teléfono</label>
-                                                <div class="input-group">
-                                                    <span class="input-group-text">+569</span>
-                                                    <input type="tel" class="form-control" id="telefono" required>
-                                                </div>
-                                            </div>
-
-                                            <div class="mb-3">
-                                                <label for="direccion" class="form-label">Dirección (opcional)</label>
-                                                <input type="text" class="form-control" id="direccion">
-                                            </div>
-
-                                            <div class="mb-3">
-                                                <label for="rut" class="form-label">RUT</label>
-                                                <input type="text" class="form-control" id="rut">
-                                            </div>
-
-                                            <div class="mb-3">
-                                                <label for="conociste" class="form-label">¿Cómo nos conociste?</label>
-                                                <select class="form-control" id="conociste" required>
-                                                    <option value="">Seleccione</option>
-                                                    <option value="redes">Redes Sociales</option>
-                                                    <option value="amigos">Amigos</option>
-                                                    <option value="web">Búsqueda Web</option>
-                                                    <option value="otros">Otros</option>
-                                                </select>
-                                            </div>
-
-                                            <div class="mb-3">
-                                                <label for="comentarios" class="form-label">Comente si tiene alguna solicitud especial (opcional)</label>
-                                                <textarea class="form-control" id="comentarios" rows="3"></textarea>
-                                            </div>
-
-                                            <button type="submit" class="btn btn-danger">AGENDAR</button>
-                                        </form>
+                                        <form id="form-detalle" action="http://moli.cl/email-kuantaz/index.php" method="POST" novalidate>
+    <div class="row mb-3">
+        <div class="col-md-6">
+            <label for="nombres" class="form-label">Nombres *</label>
+            <input type="text" class="form-control" id="nombres" name="nombres" required>
+            <div class="invalid-feedback">Este campo es obligatorio.</div>
+        </div>
+        <div class="col-md-6">
+            <label for="apellidos" class="form-label">Apellidos *</label>
+            <input type="text" class="form-control" id="apellidos" name="apellidos" required>
+            <div class="invalid-feedback">Este campo es obligatorio.</div>
+        </div>
+    </div>
+    <div class="mb-3">
+        <label for="email" class="form-label">Email *</label>
+        <input type="email" class="form-control" id="email" name="email" required pattern="^[^@\s]+@[^@\s]+\.[^@\s]+$">
+        <div class="invalid-feedback">Ingresa un email válido.</div>
+    </div>
+    <div class="mb-3">
+        <label for="telefono" class="form-label">Teléfono</label>
+        <div class="input-group">
+            <span class="input-group-text">+569</span>
+            <input type="tel" class="form-control" id="telefono" name="telefono">
+        </div>
+    </div>
+    <div class="mb-3">
+        <label for="direccion" class="form-label">Dirección (opcional)</label>
+        <input type="text" class="form-control" id="direccion" name="direccion">
+    </div>
+    <div class="mb-3">
+        <label for="rut" class="form-label">RUT</label>
+        <input type="text" class="form-control" id="rut" name="rut">
+    </div>
+    <div class="mb-3">
+        <label for="conociste" class="form-label">¿Cómo nos conociste? *</label>
+        <select class="form-control" id="conociste" name="conociste" required>
+            <option value="">Seleccione</option>
+            <option value="redes">Redes Sociales</option>
+            <option value="amigos">Amigos</option>
+            <option value="web">Búsqueda Web</option>
+            <option value="otros">Otros</option>
+        </select>
+        <div class="invalid-feedback">Este campo es obligatorio.</div>
+    </div>
+    <div class="mb-3">
+        <label for="comentarios" class="form-label">Comente si tiene alguna solicitud especial (opcional)</label>
+        <textarea class="form-control" id="comentarios" name="comentarios" rows="3"></textarea>
+    </div>
+    <input type="hidden" id="fecha" name="fecha">
+    <button type="submit" class="btn btn-danger">AGENDAR</button>
+</form>
                                     </div>
                                 </div>
                             </div>
@@ -519,12 +508,20 @@
                   target="_blank"
                   ><i class="fas fa-map-marker-alt"></i
                 ></a>
-                <a href="tel:+56912345678"><i class="fas fa-phone"></i></a>
+                <a href="tel:+569+56995490340"><i class="fas fa-phone"></i></a>
                 <a href="mailto:contacto@moli.cl"><i class="fas fa-envelope"></i></a>
                 <a href="https://www.instagram.com/moli_chile/"
                   ><i class="fab fa-instagram"></i
                 ></a>
                 <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+                <a
+                href="https://wa.me/+56995490340"
+                class="whatsapp-float"
+                target="_blank"
+              >
+                <i class="fab fa-whatsapp"></i>
+              </a>
             </div>
 
             <p class="text-center textodireccionfooter"><br><strong>&nbsp;Av. Sucre 2385, Ñuñoa I Santiago, Chile
@@ -1039,3 +1036,50 @@ document.addEventListener('DOMContentLoaded', function() {
         );
     });
 </script>
+
+<script>
+$(document).ready(function() {
+    $('#datetimepicker').on('change', function() {
+        $('#collapseTwo').collapse('show');
+    });
+});
+</script>
+
+<script>
+// Validación personalizada Bootstrap y bloqueo de envío si no es válido
+(function() {
+    'use strict';
+    window.addEventListener('load', function() {
+        var form = document.getElementById('form-detalle');
+        form.addEventListener('submit', function(event) {
+            // Copiar valor de datetimepicker al campo oculto
+            document.getElementById('fecha').value = document.getElementById('datetimepicker').value;
+            if (form.checkValidity() === false) {
+                event.preventDefault();
+                event.stopPropagation();
+            }
+            form.classList.add('was-validated');
+        }, false);
+    }, false);
+})();
+</script>
+
+<!-- Modal de éxito -->
+<div class="modal fade" id="modalExito" tabindex="-1" role="dialog" aria-labelledby="modalExitoLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalExitoLabel">¡Envío exitoso!</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        Tu solicitud ha sido enviada correctamente. Pronto nos pondremos en contacto contigo.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-success" data-dismiss="modal">Aceptar</button>
+      </div>
+    </div>
+  </div>
+</div>

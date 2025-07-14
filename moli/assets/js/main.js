@@ -178,11 +178,12 @@ var proyectos = [
 
 function initialget() {
   var html = "";
+
   proyectos.map((item, index) => {
     html +=
       "<div id='" +
       index +
-      "'class='col-imagen col-sm-3 flex-box flex-justify-center flex-align-center'><a><img class='img-fluid' src='" +
+      "'class='col-imagen col-md-3 flex-box flex-justify-center flex-align-center'><a><img class='img-fluid' src='" +
       item.src +
       "'></a></div>";
   });

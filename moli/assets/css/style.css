@@ -317,3 +317,74 @@
   width: 100%;
   padding: 20px;
 }
+
+@media (max-width: 768px) {
+  .capsulas-container {
+    width: 320px !important;
+    max-width: 320px !important;
+    padding: 5px 0 !important;
+    overflow-x: auto !important;
+    position: relative;
+    display: block;
+  }
+  .capsula-item {
+    min-width: 33.33vw !important;
+    max-width: 33.33vw !important;
+    flex: 0 0 33.33vw !important;
+    box-sizing: border-box;
+  }
+  #capsulaActivaIMG img {
+    width: 100% !important;
+    height: auto !important;
+    max-width: 220px !important;
+  }
+  .carousel-control-prev,
+  .carousel-control-next {
+    top: 40%;
+    left: 0 !important;
+    right: 0 !important;
+    width: 40px !important;
+    height: 40px !important;
+    background: rgba(255, 255, 255, 0.8) !important;
+    border-radius: 50%;
+    z-index: 20 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  .carousel-control-prev {
+    left: 5px !important;
+    right: auto !important;
+  }
+  .carousel-control-next {
+    right: 5px !important;
+    left: auto !important;
+  }
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 1000;
+  background-color: #25d366;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 30px;
+  box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  background-color: #128c7e;
+  transform: scale(1.1);
+  color: white;
+}
