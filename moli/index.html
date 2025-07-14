@@ -413,7 +413,7 @@
                                 </div>
                                 <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#visitaAccordion">
                                     <div class="card-body">
-                                        <form id="form-detalle" action="http://moli.cl/email-kuantaz/index.php" method="POST" novalidate>
+                                        <form id="form-detalle" action="https://moli.cl/email-kuantaz/index.php" method="POST" novalidate>
     <div class="row mb-3">
         <div class="col-md-6">
             <label for="nombres" class="form-label">Nombres *</label>
@@ -1046,19 +1046,40 @@ $(document).ready(function() {
 </script>
 
 <script>
-// Validación personalizada Bootstrap y bloqueo de envío si no es válido
+// Validación personalizada Bootstrap y envío por AJAX con modal de éxito
 (function() {
     'use strict';
     window.addEventListener('load', function() {
         var form = document.getElementById('form-detalle');
         form.addEventListener('submit', function(event) {
+            event.preventDefault();
             // Copiar valor de datetimepicker al campo oculto
             document.getElementById('fecha').value = document.getElementById('datetimepicker').value;
             if (form.checkValidity() === false) {
-                event.preventDefault();
                 event.stopPropagation();
+                form.classList.add('was-validated');
+                return;
             }
             form.classList.add('was-validated');
+            
+            // Envío por AJAX
+            $.ajax({
+                url: form.action,
+                type: 'POST',
+                data: $(form).serialize(),
+                success: function(response) {
+                    if (response.includes('Gracias')) {
+                        $('#modalExito').modal('show');
+                        form.reset();
+                        form.classList.remove('was-validated');
+                    } else {
+                        alert('Ocurrió un error al enviar el formulario. Intenta nuevamente.');
+                    }
+                },
+                error: function() {
+                    alert('Ocurrió un error al enviar el formulario. Intenta nuevamente.');
+                }
+            });
         }, false);
     }, false);
 })();
