@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro">
     <link rel="stylesheet" href="assets/css/Bold-BS4-Cards-with-Hover-Effect-50.css">
     <link rel="stylesheet" href="assets/css/jquery.fancybox.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@eonasdan/tempus-dominus@6.7.19/dist/css/tempus-dominus.min.css">
+
 
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -394,10 +394,7 @@
                                 <div id="collapseOne" class="collapse show" aria-labelledby="headingOne" data-parent="#visitaAccordion">
                                     <div class="card-body">
                                         <div class="input-group mb-3">
-                                            <input type="text" class="form-control" id="datetimepicker" placeholder="Selecciona fecha y hora">
-                                            <span class="input-group-text">
-                                                <i class="fas fa-calendar"></i>
-                                            </span>
+                                            <input type="datetime-local" class="form-control" id="datetimepicker" placeholder="Selecciona fecha y hora">
                                         </div>
                                     </div>
                                 </div>
@@ -545,7 +542,6 @@
     <script src="assets/js/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
     <script src="assets/bootstrap/js/bootstrap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@eonasdan/tempus-dominus@6.7.19/dist/js/tempus-dominus.min.js"></script>
     <script src="assets/js/jquery.fancybox.min.js"></script>
     <script src="assets/js/main.js"></script>
 
@@ -1193,53 +1189,6 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 
-<script>
-    document.addEventListener("DOMContentLoaded", function () {
-        const picker = new tempusDominus.TempusDominus(
-            document.getElementById("datetimepicker"),
-            {
-                localization: {
-                    locale: "es",
-                    format: "dd/MM/yyyy HH:mm",
-                },
-                restrictions: {
-                    minDate: new Date(),
-                    daysOfWeekDisabled: [0], // Domingo deshabilitado
-                },
-                display: {
-                    components: {
-                        decades: false,
-                        year: true,
-                        month: true,
-                        date: true,
-                        hours: true,
-                        minutes: true,
-                        seconds: false,
-                    },
-                    icons: {
-                        time: "fas fa-clock",
-                        date: "fas fa-calendar",
-                        up: "fas fa-arrow-up",
-                        down: "fas fa-arrow-down",
-                        previous: "fas fa-chevron-left",
-                        next: "fas fa-chevron-right",
-                        today: "fas fa-calendar-check",
-                        clear: "fas fa-trash",
-                        close: "fas fa-xmark",
-                    },
-                },
-            }
-        );
-    });
-</script>
-
-<script>
-$(document).ready(function() {
-    $('#datetimepicker').on('change', function() {
-        $('#collapseTwo').collapse('show');
-    });
-});
-</script>
 
 <script>
 // Validación personalizada Bootstrap y envío por AJAX con modal de éxito
