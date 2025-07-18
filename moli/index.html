@@ -1207,11 +1207,25 @@ document.addEventListener('DOMContentLoaded', function() {
             }
             form.classList.add('was-validated');
             
-            // Envío por AJAX
+            // Recopilar datos del formulario
+            var formData = {
+                nombres: document.getElementById('nombres').value,
+                apellidos: document.getElementById('apellidos').value,
+                email: document.getElementById('email').value,
+                telefono: document.getElementById('telefono').value,
+                direccion: document.getElementById('direccion').value,
+                rut: document.getElementById('rut').value,
+                conociste: document.getElementById('conociste').value,
+                comentarios: document.getElementById('comentarios').value,
+                fecha: document.getElementById('fecha').value
+            };
+
+            // Envío por AJAX como JSON
             $.ajax({
                 url: form.action,
                 type: 'POST',
-                data: $(form).serialize(),
+                contentType: 'application/json',
+                data: JSON.stringify(formData),
                 success: function(response) {
                     if (response.includes('Gracias')) {
                         $('#modalExito').modal('show');
